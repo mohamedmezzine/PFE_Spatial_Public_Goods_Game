@@ -142,6 +142,10 @@ The experiments suggest three main conclusions:
 2. **The public-good multiplier controls the transition toward cooperation.** Above a critical threshold, cooperation becomes much more stable.
 3. **Model complexity is not always beneficial.** DQN has greater representational capacity, but it is more sensitive to hyperparameters and computational constraints. In this project, Q-learning provided the best performance/complexity trade-off.
 
+## Report
+
+The full academic report is available here: [Apprentissage par Renforcement et l'Évolution de la Coopération](L%27APPRENTISSAGE_PAR_RENFORCEMENT_ET_L%27EVOLUTION_DE_LA_COOPERATION.pdf).
+
 ## Repository Structure
 
 ```text
@@ -161,6 +165,7 @@ The experiments suggest three main conclusions:
 │   ├── fermi_rule/
 │   │   └── runner.py
 │   └── proportional_imitation/
+├── L'APPRENTISSAGE_PAR_RENFORCEMENT_ET_L'EVOLUTION_DE_LA_COOPERATION.pdf
 ├── requirements.txt
 └── README.md
 ```
