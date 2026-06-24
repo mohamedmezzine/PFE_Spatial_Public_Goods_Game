@@ -1,0 +1,9 @@
+{
+  "multiplier": 0.75,
+  "beta": 1.0,
+  "grid_size": 10,
+  "num_episodes": 15,
+  "steps_per_episode": 1300,
+  "test_param": "multiplier",
+  "test_value": 0.75
+}

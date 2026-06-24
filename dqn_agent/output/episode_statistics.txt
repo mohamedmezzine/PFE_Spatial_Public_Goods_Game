@@ -1,0 +1,33 @@
+EPISODE STATISTICS SUMMARY
+==================================================
+
+CONTRIBUTION STATISTICS:
+Mean: 0.4939
+Standard Deviation: 0.0042
+Minimum: 0.4852
+Maximum: 0.4998
+Range: 0.0146
+Coefficient of Variation: 0.0085
+
+PAYOFF STATISTICS:
+Mean: 0.9879
+Standard Deviation: 0.0084
+Minimum: 0.9703
+Maximum: 0.9995
+Range: 0.0292
+Coefficient of Variation: 0.0085
+
+CORRELATION BETWEEN CONTRIBUTIONS AND PAYOFFS: 1.0000
+
+EPISODE-BY-EPISODE DATA:
+Episode	Contribution	Payoff
+1	0.4924		0.9848
+2	0.4998		0.9995
+3	0.4943		0.9886
+4	0.4904		0.9807
+5	0.4944		0.9887
+6	0.4930		0.9859
+7	0.4979		0.9958
+8	0.4926		0.9851
+9	0.4852		0.9703
+10	0.4996		0.9993

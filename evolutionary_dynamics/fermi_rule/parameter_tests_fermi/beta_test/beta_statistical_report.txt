@@ -1,0 +1,29 @@
+STATISTICAL ANALYSIS REPORT - BETA (FERMI RULE)
+============================================================
+
+MODEL: Fermi Rule Strategy Update
+P(i<-j) = 1 / (1 + exp[-beta(pi_j - pi_i)])
+
+CORRELATION ANALYSIS:
+  beta vs Final Contribution:
+    Pearson r = -0.3283, p-value = 0.472275
+  beta vs Final Payoff:
+    Pearson r = -0.3283, p-value = 0.472275
+  beta vs Stability (std dev):
+    Pearson r = -0.3359, p-value = 0.461402
+
+DESCRIPTIVE STATISTICS:
+  Parameter range: 0.100 - 20.000
+  Contribution range: 0.0000 - 0.0533
+  Payoff range: 0.0000 - 0.2667
+  Stability range: 0.0001 - 0.0855
+
+OPTIMAL PARAMETER VALUES:
+  For highest contribution: beta = 0.100
+  For highest payoff: beta = 0.100
+  For highest stability: beta = 5.000
+
+SELECTION INTENSITY ANALYSIS:
+  Low beta (< 1): More random strategy adoption
+  High beta (> 10): Nearly deterministic best-response
+  Optimal beta for cooperation: 0.100

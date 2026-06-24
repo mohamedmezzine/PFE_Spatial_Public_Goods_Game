@@ -1,0 +1,27 @@
+STATISTICAL ANALYSIS REPORT - MULTIPLIER (FERMI RULE)
+============================================================
+
+MODEL: Fermi Rule Strategy Update
+P(i<-j) = 1 / (1 + exp[-beta(pi_j - pi_i)])
+
+CORRELATION ANALYSIS:
+  multiplier vs Final Contribution:
+    Pearson r = nan, p-value = nan
+  multiplier vs Final Payoff:
+    Pearson r = nan, p-value = nan
+  multiplier vs Stability (std dev):
+    Pearson r = 0.7998, p-value = 0.003126
+
+DESCRIPTIVE STATISTICS:
+  Parameter range: 0.000 - 3.000
+  Contribution range: 0.0000 - 0.0000
+  Payoff range: 0.0000 - 0.0000
+  Stability range: 0.0002 - 0.0014
+
+OPTIMAL PARAMETER VALUES:
+  For highest contribution: multiplier = 0.000
+  For highest payoff: multiplier = 0.000
+  For highest stability: multiplier = 0.500
+
+PHASE TRANSITION ANALYSIS:
+  Critical value (theoretical): r = 1.0
